@@ -8,7 +8,7 @@ My research also involved developing and maintaining large-scale data processing
 
 ## Projects
 
-I am developing independent projects in quantitative finance and particle physics, building on my research experience while exploring new computational methods and applications.
+I am developing independent projects in quantitative finance, particle physics, and engineering design, building on my research experience while exploring new computational approaches and applications.
 
 ### [QuantFlux](https://github.com/luisfelipegz/quantflux)
 
@@ -21,3 +21,7 @@ An independent project rebuilding and extending methods from my doctoral researc
 ### [Erdős Institute Quantitative Finance Project](https://github.com/luisfelipegz/VolatilityDynamicsArithmeticAsianOptions)
 
 A research project investigating the effects of volatility dynamics on arithmetic Asian option pricing using geometric Brownian motion and GARCH(1,1) models.
+
+### [DesignFlux](https://github.com/luisfelipegz/designflux)
+
+An engineering design project focused on parametric CAD, automated design validation, numerical optimization, and machine learning for engineering applications.
